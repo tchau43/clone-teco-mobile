@@ -1,0 +1,1505 @@
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2025-12-17 00:30+0700\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: vie\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Plural-Forms: \n"
+
+#: src/app/(auth)/phone-number-login.tsx:127
+msgid " LOST ACCESS TO LINKED PHONE NUMBER?"
+msgstr " MẤT QUYỀN TRUY CẬP SỐ ĐIỆN THOẠI ĐÃ LIÊN KẾT?"
+
+#: src/components/common/TextField/TextField.tsx:143
+msgid "(optional)"
+msgstr "(tùy chọn)"
+
+#. placeholder {0}: data.bankName
+#. placeholder {1}: data.accountNumberMasked
+#: src/features/cash/components/BankAccountCard.tsx:39
+msgid "{0} account ending in {1}"
+msgstr "Tài khoản {0} kết thúc bằng {1}"
+
+#: src/features/kyc/components/onboarding/OnboardingStepBadge.tsx:55
+msgid "{text}"
+msgstr "{text}"
+
+#: src/features/kyc/constants/steps.ts:29
+msgid "> $ 500,000"
+msgstr "> $ 500.000"
+
+#: src/features/kyc/constants/steps.ts:28
+msgid "$100,000 to $499,999"
+msgstr "$100.000 đến $499.999"
+
+#: src/features/kyc/constants/steps.ts:26
+msgid "$20,000 to $49,999"
+msgstr "$20.000 đến $49.999"
+
+#: src/features/kyc/constants/steps.ts:27
+msgid "$50,000 to $99,999"
+msgstr "$50.000 đến $99.999"
+
+#: src/app/(protected)/cash/payment-method.tsx:35
+msgid "1-3 days"
+msgstr "1-3 ngày"
+
+#: src/app/(protected)/portfolio-detail/cash.tsx:51
+msgid "1,2343423 shares"
+msgstr "1.234.3423 cổ phiếu"
+
+#: src/app/(protected)/portfolio-detail/cash.tsx:59
+msgid "2,2467458 shares"
+msgstr "2.246.7458 cổ phiếu"
+
+#: src/features/market/components/KeyStatistics.tsx:81
+msgid "52-Week High"
+msgstr "Cao nhất 52 tuần"
+
+#: src/features/market/components/KeyStatistics.tsx:73
+msgid "52-Week Low"
+msgstr "Thấp nhất 52 tuần"
+
+#: src/features/market/components/AboutSection.tsx:40
+msgid "ABOUT"
+msgstr "VỀ CHÚNG TÔI"
+
+#: src/app/(protected)/(tabs)/_layout.tsx:64
+msgid "Academy"
+msgstr "Học viện"
+
+#: src/app/(protected)/portfolio-detail/cash.tsx:66
+msgid "Account ***1234"
+msgstr "Tài khoản ***1234"
+
+#: src/app/(protected)/cash/bank-account.tsx:71
+msgid "Add Account"
+msgstr "Thêm tài khoản"
+
+#: src/app/(protected)/cash/add-bank-account.tsx:63
+msgid "Add bank account"
+msgstr "Thêm tài khoản ngân hàng"
+
+#: src/app/(protected)/cash/payment-method.tsx:57
+#: src/app/(protected)/cash/transaction.tsx:134
+msgid "Add money"
+msgstr "Thêm tiền"
+
+#: src/features/kyc/components/steps/Step2Birthday.tsx:116
+#: src/features/kyc/constants/steps.ts:8
+msgid "Add your birthday"
+msgstr "Thêm ngày sinh của bạn"
+
+#: src/app/(auth)/(kyc)/review-agreements.tsx:166
+msgid "Agree & Continue"
+msgstr "Đồng ý & Tiếp tục"
+
+#: src/app/(auth)/(kyc)/review-agreements.tsx:80
+#: src/app/(auth)/(kyc)/review-agreements.tsx:140
+msgid "Alpaca Customer Agreement"
+msgstr "Thỏa thuận Khách hàng Alpaca"
+
+#: src/app/(protected)/markets/[id]/review.tsx:149
+#: src/features/market/components/MarketOrderBottomSheet.tsx:62
+msgid "Amount"
+msgstr "Số tiền"
+
+#: src/features/market/components/AnalystRatings.tsx:21
+msgid "Analysts"
+msgstr "Chuyên gia phân tích"
+
+#: src/features/kyc/constants/introScreens.ts:26
+msgid "Answer a few questions about investing"
+msgstr "Trả lời một số câu hỏi về đầu tư"
+
+#: src/app/(protected)/portfolio-detail/cash.tsx:42
+msgid "Apple Pay"
+msgstr "Apple Pay"
+
+#: src/features/kyc/constants/steps.ts:21
+msgid "Are or were you, a family member, or close associate a politically exposed person?"
+msgstr "Bạn hoặc thành viên gia đình, hoặc người thân thiết có phải là người tiếp xúc chính trị không?"
+
+#: src/features/kyc/constants/steps.ts:12
+msgid "Are you a United States (US) person?"
+msgstr "Bạn có phải là người Hoa Kỳ (US) không?"
+
+#. placeholder {0}: balance.toFixed(2)
+#. placeholder {0}: formatAmount(balance.toFixed(2))
+#: src/app/(protected)/cash/transaction.tsx:200
+#: src/app/(protected)/markets/[id]/order.tsx:193
+msgid "Balance: ${0}"
+msgstr "Số dư: ${0}"
+
+#: src/app/(protected)/cash/review.tsx:61
+msgid "Bank A"
+msgstr "Ngân hàng A"
+
+#: src/app/(protected)/cash/bank-account.tsx:65
+msgid "Bank Account"
+msgstr "Tài khoản ngân hàng"
+
+#: src/app/(protected)/cash/add-bank-account.tsx:81
+msgid "Bank account number"
+msgstr "Số tài khoản ngân hàng"
+
+#: src/features/market/components/CommunitySentiment.tsx:42
+msgid "Bought"
+msgstr "Đã mua"
+
+#: src/features/market/components/OrderPlacedBottomSheet.tsx:111
+msgid "BOUGHT"
+msgstr "ĐÃ MUA"
+
+#: src/features/kyc/constants/steps.ts:36
+msgid "Business Ownership"
+msgstr "Sở hữu doanh nghiệp"
+
+#: src/app/(protected)/markets/[id]/order.tsx:133
+#: src/app/(protected)/markets/[id]/review.tsx:46
+#: src/features/market/components/AnalystRatings.tsx:42
+#: src/features/market/components/TradingActions.tsx:39
+msgid "Buy"
+msgstr "Mua"
+
+#: src/app/(protected)/portfolio-detail/cash.tsx:58
+msgid "Buy Meta"
+msgstr "Mua Meta"
+
+#: src/app/(protected)/markets/[id]/review.tsx:48
+msgid "Buying"
+msgstr "Đang mua"
+
+#: src/app/(auth)/(kyc)/review-agreements.tsx:130
+msgid "By clicking 'Agree and continue' I understand I am signing this agreement electronically, and that my electronic signature will have the same effect as physically signing and returning the Application Agreement."
+msgstr "Bằng cách nhấp vào 'Đồng ý và tiếp tục', tôi hiểu rằng tôi đang ký thỏa thuận này bằng điện tử và chữ ký điện tử của tôi sẽ có hiệu lực tương tự như ký và gửi lại bản xác nhận đăng ký vật lý."
+
+#: src/app/(auth)/phone-number-login.tsx:153
+msgid "By creating an account, you agree that you have read and accepted our "
+msgstr "Bằng việc tạo tài khoản, bạn đồng ý rằng bạn đã đọc và chấp nhận "
+
+#: src/app/(auth)/sign-up-email.tsx:190
+#: src/app/choose-language.tsx:146
+msgid "By creating an account, you agree that you have read and accepted our <0>Terms of use.</0>"
+msgstr "Bằng việc tạo tài khoản, bạn đồng ý rằng bạn đã đọc và chấp nhận <0>Điều khoản sử dụng.</0>"
+
+#: src/app/(protected)/markets/[id]/review.tsx:237
+msgid "By placing this order, you agree to our terms and conditions. Market orders are executed at the current market price and may vary from the estimated price shown above."
+msgstr "Bằng cách đặt lệnh này, bạn đồng ý với các điều khoản và điều kiện của chúng tôi. Lệnh thị trường được thực hiện theo giá thị trường hiện tại và có thể khác với giá ước tính được hiển thị ở trên."
+
+#: src/features/notifications/components/SearchBar.tsx:106
+msgid "Cancel"
+msgstr "Hủy"
+
+#: src/features/notifications/components/SearchBar.tsx:102
+msgid "Cancel search"
+msgstr "Hủy tìm kiếm"
+
+#: src/app/(protected)/(tabs)/portfolio.tsx:39
+#: src/app/(protected)/portfolio-detail/cash.tsx:125
+msgid "Cash"
+msgstr "Tiền mặt"
+
+#: src/app/(protected)/markets/[id]/index.tsx:236
+msgid "Chat"
+msgstr "Trò chuyện"
+
+#: src/app/(protected)/cash/payment-method.tsx:58
+msgid "Choose payment method"
+msgstr "Chọn phương thức thanh toán"
+
+#: src/app/choose-language.tsx:120
+msgid "Choose your language"
+msgstr "Chọn ngôn ngữ của bạn"
+
+#: src/features/kyc/components/steps/Step5Citizenship.tsx:203
+msgid "Citizen"
+msgstr "Công dân"
+
+#: src/features/kyc/components/steps/Step4Address.tsx:156
+#: src/features/kyc/components/steps/Step4Address.tsx:159
+msgid "City"
+msgstr "Thành phố"
+
+#: src/features/kyc/utils/validation.ts:163
+msgid "City is required"
+msgstr "Thành phố là bắt buộc"
+
+#: src/features/notifications/components/SearchBar.tsx:91
+msgid "Clear search"
+msgstr "Xóa tìm kiếm"
+
+#: src/features/kyc/constants/introScreens.ts:20
+#: src/features/kyc/constants/introScreens.ts:30
+#: src/features/kyc/constants/introScreens.ts:41
+#: src/features/kyc/constants/introScreens.ts:52
+msgid "Close"
+msgstr "Đóng"
+
+#: src/features/market/components/CommunitySentiment.tsx:21
+msgid "Community"
+msgstr "Cộng đồng"
+
+#: src/features/kyc/schemas/investmentQuestionnaireSchemas.ts:71
+msgid "Company address is required"
+msgstr "Địa chỉ công ty là bắt buộc"
+
+#: src/features/kyc/schemas/investmentQuestionnaireSchemas.ts:77
+msgid "Company address must be at least 2 characters"
+msgstr "Địa chỉ công ty phải có ít nhất 2 ký tự"
+
+#: src/features/kyc/schemas/investmentQuestionnaireSchemas.ts:56
+msgid "Company name is required"
+msgstr "Tên công ty là bắt buộc"
+
+#: src/features/kyc/schemas/investmentQuestionnaireSchemas.ts:62
+msgid "Company name must be at least 2 characters"
+msgstr "Tên công ty phải có ít nhất 2 ký tự"
+
+#: src/features/kyc/components/investment-profile/Step4EmploymentDetails.tsx:44
+msgid "Company's name"
+msgstr "Tên công ty"
+
+#: src/features/kyc/utils/validation.ts:81
+msgid "Complete date is required"
+msgstr "Ngày hoàn thành là bắt buộc"
+
+#: src/features/kyc/components/onboarding/OnboardingHeader.tsx:26
+#: src/features/kyc/components/onboarding/OnboardingScreen.tsx:64
+msgid "COMPLETE THESE STEPS TO START INVESTING."
+msgstr "HOÀN THÀNH CÁC BƯỚC SAU ĐỂ BẮT ĐẦU ĐẦU TƯ."
+
+#: src/app/(protected)/cash/confirm-otp.tsx:29
+#: src/app/(protected)/cash/confirm-otp.tsx:33
+#: src/app/(protected)/cash/review.tsx:191
+#: src/features/kyc/components/customer-profile/BirthdayDatePickerModal.tsx:70
+msgid "Confirm"
+msgstr "Xác nhận"
+
+#: src/components/screen/ConfirmOTPScreen.tsx:107
+msgid "Confirm OTP"
+msgstr "Xác nhận OTP"
+
+#: src/app/(auth)/sign-up-email.tsx:144
+msgid "Confirm Password"
+msgstr "Xác nhận mật khẩu"
+
+#: src/app/(protected)/cash/confirm-otp.tsx:28
+msgid "Confirm Top-up"
+msgstr "Xác nhận nạp tiền"
+
+#: src/app/(protected)/cash/confirm-otp.tsx:32
+msgid "Confirm Withdrawal"
+msgstr "Xác nhận rút tiền"
+
+#: src/app/(auth)/confirm-otp.tsx:23
+#: src/app/(auth)/phone-number-login.tsx:144
+#: src/app/(auth)/sign-up-email.tsx:180
+#: src/app/(auth)/sign-up-phone.tsx:135
+#: src/app/(protected)/cash/add-bank-account.tsx:55
+#: src/app/(protected)/cash/transfer-sent.tsx:35
+#: src/app/choose-language.tsx:134
+#: src/components/common/VerificationSuccess/VerificationSuccess.tsx:102
+#: src/components/screen/ConfirmOTPScreen.tsx:128
+#: src/features/kyc/components/shared/StepNavigation.tsx:65
+#: src/features/kyc/components/steps/Step1Name.tsx:171
+#: src/features/kyc/components/steps/Step2Birthday.tsx:212
+#: src/features/kyc/components/steps/Step3Email.tsx:208
+#: src/features/kyc/components/steps/Step4Address.tsx:211
+#: src/features/kyc/components/steps/Step5Citizenship.tsx:289
+#: src/features/kyc/constants/introScreens.ts:19
+#: src/features/kyc/constants/introScreens.ts:29
+#: src/features/kyc/constants/introScreens.ts:40
+#: src/features/kyc/constants/introScreens.ts:51
+msgid "Continue"
+msgstr "Tiếp tục"
+
+#: src/features/kyc/schemas/customerProfileSchemas.ts:96
+#: src/features/kyc/schemas/customerProfileSchemas.ts:130
+#: src/features/kyc/utils/validation.ts:187
+msgid "Country is required"
+msgstr "Quốc gia là bắt buộc"
+
+#: src/features/kyc/components/steps/Step1Name.tsx:96
+#: src/features/kyc/constants/steps.ts:7
+msgid "Create your customer profile"
+msgstr "Tạo hồ sơ khách hàng của bạn"
+
+#: src/app/(auth)/(kyc)/review-agreements.tsx:122
+msgid "Customer Agreement of Teko Tech Pte. Ltd."
+msgstr "Thỏa thuận Khách hàng của Teko Tech Pte. Ltd."
+
+#: src/features/kyc/components/customer-profile/Step2Birthday.tsx:76
+#: src/features/kyc/components/steps/Step2Birthday.tsx:141
+msgid "Date of birthday"
+msgstr "Ngày sinh"
+
+#: src/features/kyc/components/steps/Step2Birthday.tsx:156
+msgid "Day"
+msgstr "Ngày"
+
+#: src/features/kyc/schemas/customerProfileSchemas.ts:29
+#: src/features/kyc/schemas/customerProfileSchemas.ts:121
+msgid "Day is required"
+msgstr "Ngày là bắt buộc"
+
+#: src/features/kyc/schemas/customerProfileSchemas.ts:30
+msgid "Day must be a number"
+msgstr "Ngày phải là số"
+
+#: src/features/market/components/KeyStatistics.tsx:88
+msgid "Day's Range"
+msgstr "Biên độ trong ngày"
+
+#: src/features/kyc/components/customer-profile/Step2Birthday.tsx:109
+#: src/features/kyc/components/steps/Step2Birthday.tsx:159
+msgid "DD"
+msgstr "DD"
+
+#: src/features/kyc/components/steps/Step2Birthday.tsx:143
+msgid "DD / MM / YYYY"
+msgstr "DD / MM / YYYY"
+
+#: src/app/(protected)/portfolio-detail/cash.tsx:43
+msgid "Deposit"
+msgstr "Nạp tiền"
+
+#: src/features/kyc/components/steps/Step3Email.tsx:178
+msgid "Did you mean: {emailSuggestion}?"
+msgstr "Ý bạn là: {emailSuggestion}?"
+
+#: src/app/(auth)/sign-up-email.tsx:111
+#: src/features/kyc/components/customer-profile/Step3Email.tsx:23
+#: src/features/kyc/components/steps/Step3Email.tsx:158
+msgid "Email"
+msgstr "Email"
+
+#: src/features/auth/schemas/validation.ts:17
+#: src/features/auth/schemas/validation.ts:19
+#: src/features/auth/schemas/validation.ts:38
+#: src/features/auth/schemas/validation.ts:40
+#: src/features/kyc/schemas/customerProfileSchemas.ts:84
+#: src/features/kyc/schemas/customerProfileSchemas.ts:126
+#: src/features/kyc/utils/validation.ts:129
+msgid "Email is required"
+msgstr "Email là bắt buộc"
+
+#: src/app/(auth)/confirm-otp.tsx:21
+#: src/components/common/VerificationSuccess/VerificationSuccess.tsx:50
+msgid "Email Verified!"
+msgstr "Email đã được xác minh!"
+
+#: src/features/kyc/constants/steps.ts:41
+msgid "Employed"
+msgstr "Đang làm việc"
+
+#: src/features/kyc/components/investment-profile/Step4EmploymentDetails.tsx:27
+msgid "Employment details are not required for your employment status."
+msgstr "Chi tiết việc làm không bắt buộc cho tình trạng việc làm của bạn."
+
+#: src/app/(auth)/sign-in.tsx:127
+msgid "Enter phone number or email"
+msgstr "Nhập số điện thoại hoặc email"
+
+#: src/app/(auth)/sign-in.tsx:124
+msgid "Enter Phone number or Email"
+msgstr "Nhập số điện thoại hoặc Email"
+
+#: src/app/(protected)/cash/add-bank-account.tsx:82
+msgid "Enter your bank account number"
+msgstr "Nhập số tài khoản ngân hàng của bạn"
+
+#: src/app/(auth)/sign-up-email.tsx:145
+msgid "Enter your confirm password"
+msgstr "Nhập lại mật khẩu xác nhận"
+
+#: src/features/kyc/components/customer-profile/Step5Citizenship.tsx:26
+msgid "Enter your country"
+msgstr "Nhập quốc gia của bạn"
+
+#: src/app/(auth)/sign-up-email.tsx:112
+msgid "Enter your email"
+msgstr "Nhập email của bạn"
+
+#: src/app/(auth)/sign-in.tsx:144
+#: src/app/(auth)/sign-up-email.tsx:125
+msgid "Enter your password"
+msgstr "Nhập mật khẩu của bạn"
+
+#: src/features/kyc/components/customer-profile/Step7TaxId.tsx:26
+msgid "Enter your Tax ID"
+msgstr "Nhập mã số thuế của bạn"
+
+#: src/app/(auth)/(kyc)/customer-profile.tsx:233
+msgid "Error"
+msgstr "Lỗi"
+
+#: src/app/(protected)/markets/[id]/review.tsx:131
+msgid "Estimated shares"
+msgstr "Số cổ phiếu ước tính"
+
+#: src/app/(protected)/(tabs)/portfolio.tsx:30
+#: src/app/(protected)/portfolio-detail/stocks.tsx:30
+msgid "ETFs"
+msgstr "ETF"
+
+#: src/features/kyc/components/customer-profile/Step4Address.tsx:26
+#: src/features/kyc/components/investment-profile/Step4EmploymentDetails.tsx:58
+#: src/features/kyc/components/steps/Step4Address.tsx:136
+msgid "Europa-Allee 41"
+msgstr "Europa-Allee 41"
+
+#: src/features/market/components/Events.tsx:104
+msgid "Events"
+msgstr "Sự kiện"
+
+#: src/app/(auth)/sign-in.tsx:174
+msgid "FACE ID"
+msgstr "FACE ID"
+
+#: src/app/(auth)/(kyc)/customer-profile.tsx:234
+msgid "Failed to submit your profile. Please try again."
+msgstr "Không thể gửi hồ sơ của bạn. Vui lòng thử lại."
+
+#: src/features/kyc/constants/steps.ts:37
+msgid "Family"
+msgstr "Gia đình"
+
+#: src/app/(protected)/favourites.tsx:43
+msgid "Favourites"
+msgstr "Yêu thích"
+
+#: src/constants/notification-data.ts:22
+#: src/constants/notification-data.ts:71
+#: src/constants/notification-data.ts:92
+msgid "Favourites updates"
+msgstr "Cập nhật yêu thích"
+
+#: src/features/cash/components/PaymentMethodCard.tsx:92
+msgid "Fee"
+msgstr "Phí"
+
+#: src/features/kyc/components/customer-profile/Step1Name.tsx:39
+#: src/features/kyc/components/steps/Step1Name.tsx:134
+msgid "First name"
+msgstr "Tên"
+
+#: src/features/kyc/schemas/customerProfileSchemas.ts:13
+#: src/features/kyc/schemas/customerProfileSchemas.ts:118
+#: src/features/kyc/utils/validation.ts:44
+msgid "First name is required"
+msgstr "Tên là bắt buộc"
+
+#: src/features/kyc/schemas/customerProfileSchemas.ts:14
+#: src/features/kyc/schemas/customerProfileSchemas.ts:119
+#: src/features/kyc/utils/validation.ts:50
+msgid "First name must be at least 2 characters"
+msgstr "Tên phải có ít nhất 2 ký tự"
+
+#: src/features/market/components/AnalystRatings.tsx:63
+msgid "Hold"
+msgstr "Giữ"
+
+#: src/features/market/components/RelatedAssets.tsx:75
+msgid "HOLDERS OF SOL ALSO OWN"
+msgstr "NGƯỜI SỞ HỮU SOL CŨNG SỞ HỮU"
+
+#: src/app/(protected)/(tabs)/_layout.tsx:28
+msgid "Home"
+msgstr "Trang chủ"
+
+#: src/features/kyc/components/onboarding/OnboardingScreen.tsx:74
+msgid "HOW IT WORKS"
+msgstr "CÁCH HOẠT ĐỘNG"
+
+#: src/app/(protected)/cash/transaction.tsx:133
+msgid "How much do you want to deposit?"
+msgstr "Bạn muốn nạp bao nhiêu?"
+
+#: src/app/(protected)/markets/[id]/order.tsx:167
+msgid "How much do you want to Invest?"
+msgstr "Bạn muốn đầu tư bao nhiêu?"
+
+#: src/app/(protected)/cash/transaction.tsx:138
+msgid "How much do you want to withdraw?"
+msgstr "Bạn muốn rút bao nhiêu?"
+
+#: src/features/market/components/MarketOrderBottomSheet.tsx:185
+msgid "How would you like to invest?"
+msgstr "Bạn muốn đầu tư như thế nào?"
+
+#: src/app/(auth)/(kyc)/review-agreements.tsx:40
+msgid ""
+"I have read, understood, and agree to be bound by Alpaca Securities LLC and [your legal entity] account terms, and all other terms, disclosures and disclaimers applicable to me, as referenced in the **Alpaca Customer Agreement**. I also acknowledge that the Alpaca Customer Agreement contains a pre-dispute arbitration clause in Section 43.\n"
+"\n"
+"## US Tax Acknowledgement:\n"
+"\n"
+"Under penalties of perjury, I declare that I have examined the information on this form and to the best of my knowledge and belief it is true, correct, and complete. I further certify under penalties of perjury that:\n"
+"\n"
+"- I am the individual that is the beneficial owner (or am authorized to sign for the individual that is the beneficial owner) of all the income or proceeds to which this form relates or am using this form to document myself for chapter 4 purposes;\n"
+"\n"
+"- The person named on line 1 of this form is not a U.S. person;\n"
+"\n"
+"- This form relates to:\n"
+"  (a) income not effectively connected with the conduct of a trade or business in the United States;\n"
+"  (b) income effectively connected with the conduct of a trade or business in the United States but is not subject to tax under an applicable income tax treaty;\n"
+"  (c) the partner's share of a partnership's effectively connected taxable income; or\n"
+"  (d) the partner's amount realized from the transfer of a partnership interest subject to withholding under section 1446(f);\n"
+"\n"
+"- The person named on line 1 of this form is a resident of the treaty country listed on line 9 of the form (if any) within the meaning of the income tax treaty between the United States and that country; and\n"
+"\n"
+"- For broker transactions or barter exchanges, the beneficial owner is an exempt foreign person as defined in the instructions.\n"
+"\n"
+"- Furthermore, I authorize this form to be provided to any withholding agent that has control, receipt, or custody of the income of which I am the beneficial owner or any withholding agent that can disburse or make payments of the income of which I am the beneficial owner. I agree that I will submit a new form within 30 days if any certification made on this form becomes incorrect."
+msgstr ""
+"Tôi đã đọc, hiểu hiểu và đồng ý bị ràng buộc bởi các điều khoản tài khoản của Alpaca Securities LLC và [pháp nhân của bạn] và tất cả các điều khoản, tiết lộ và tuyên bố từ chối trách nhiệm khác áp dụng cho tôi, như được tham chiếu trong **Thỏa thuận Khách hàng Alpaca**. Tôi cũng xác nhận rằng Thỏa thuận Khách hàng Alpaca chứa điều khoản trọng tài trước tranh chấp trong Mục 43.\n"
+"\n"
+"## Xác nhận Thuế Hoa Kỳ:\n"
+"\n"
+"Dưới hình phạt của tội khai man, tôi tuyên bố rằng tôi đã kiểm tra thông tin trên mẫu này và theo kiến thức và niềm tin tốt nhất của tôi, nó là đúng, chính xác và hoàn chỉnh. Tôi thêm xác nhận dưới hình phạt của tội khai man rằng:\n"
+"\n"
+"- Tôi là cá nhân là chủ sở hữu hưởng lợi (hoặc được ủy quyền ký thay cho cá nhân là chủ sở hữu hưởng lợi) của tất cả thu nhập hoặc số tiền mà mẫu này liên quan hoặc đang sử dụng mẫu này để chứng minh bản thân cho mục đích chương 4;\n"
+"\n"
+"- Người được nêu tên trên dòng 1 của mẫu này không phải là người Hoa Kỳ;\n"
+"\n"
+"- Mẫu này liên quan đến:\n"
+"  (a) thu nhập không được kết nối hiệu quả với việc conduct kinh doanh tại Hoa Kỳ;\n"
+"  (b) thu nhập được kết nối hiệu quả với việc conduct kinh doanh tại Hoa Kỳ nhưng không chịu thuế theo hiệp định thuế áp dụng;\n"
+"  (c) phần lợi nhuận của đối tác từ thu nhập chịu thuế được kết nối hiệu quả của đối tác; hoặc\n"
+"  (d) số tiền đối tác nhận được từ việc chuyển nhượng lợi ích đối tác bị giữ lại theo mục 1446(f);\n"
+"\n"
+"- Người được nêu tên trên dòng 1 của mẫu này là cư dân của nước hiệp định được liệt kê trên dòng 9 của mẫu (nếu có) trong nghĩa vụ của hiệp định thuế giữa Hoa Kỳ và quốc gia đó; và\n"
+"\n"
+"- Đối với giao dịch môi giới hoặc trao đổi hàng hóa, chủ sở hữu hưởng lợi là người nước ngoài được miễn nghĩa như được định nghĩa trong hướng dẫn.\n"
+"\n"
+"- Hơn nữa, tôi ủy quyền cho mẫu này được cung cấp cho bất kỳ đại lý giữ thuế nào có quyền kiểm soát, nhận hoặc giữ thu nhập mà tôi là chủ sở hữu hưởng lợi hoặc bất kỳ đại lý giữ thuế nào có thể chi trả hoặc thực hiện thanh toán thu nhập mà tôi là chủ sở hữu hưởng lợi. Tôi đồng ý rằng tôi sẽ gửi mẫu mới trong vòng 30 ngày nếu bất kỳ chứng nhận nào được thực hiện trên mẫu này trở nên không chính xác."
+
+#: src/features/kyc/constants/steps.ts:35
+msgid "Inheritance"
+msgstr "Di thừa"
+
+#: src/app/(protected)/cash/payment-method.tsx:24
+#: src/app/(protected)/cash/review.tsx:86
+msgid "Instant"
+msgstr "Ngay lập tức"
+
+#: src/features/kyc/schemas/customerProfileSchemas.ts:75
+#: src/features/kyc/schemas/customerProfileSchemas.ts:170
+#: src/features/kyc/utils/validation.ts:109
+msgid "Invalid date"
+msgstr "Ngày không hợp lệ"
+
+#: src/features/kyc/schemas/customerProfileSchemas.ts:36
+#: src/features/kyc/schemas/customerProfileSchemas.ts:142
+#: src/features/kyc/utils/validation.ts:91
+msgid "Invalid day"
+msgstr "Ngày không hợp lệ"
+
+#: src/features/auth/schemas/validation.ts:20
+#: src/features/auth/schemas/validation.ts:41
+#: src/features/kyc/schemas/customerProfileSchemas.ts:85
+#: src/features/kyc/schemas/customerProfileSchemas.ts:127
+#: src/features/kyc/utils/validation.ts:136
+msgid "Invalid email format"
+msgstr "Định dạng email không hợp lệ"
+
+#: src/features/kyc/schemas/customerProfileSchemas.ts:47
+#: src/features/kyc/schemas/customerProfileSchemas.ts:149
+#: src/features/kyc/utils/validation.ts:95
+msgid "Invalid month"
+msgstr "Tháng không hợp lệ"
+
+#: src/features/kyc/schemas/customerProfileSchemas.ts:59
+#: src/features/kyc/schemas/customerProfileSchemas.ts:156
+#: src/features/kyc/utils/validation.ts:100
+msgid "Invalid year"
+msgstr "Năm không hợp lệ"
+
+#: src/app/(protected)/(tabs)/_layout.tsx:40
+#: src/app/(protected)/portfolio-detail/stocks.tsx:53
+msgid "Invest"
+msgstr "Đầu tư"
+
+#: src/features/market/components/MarketOrderBottomSheet.tsx:72
+msgid "Invest by choosing how many shares. Example: Buy 2 shares"
+msgstr "Đầu tư bằng cách chọn số lượng cổ phiếu. Ví dụ: Mua 2 cổ phiếu"
+
+#: src/features/market/components/MarketOrderBottomSheet.tsx:64
+msgid "Invest by choosing how much money. Example: Invest $100"
+msgstr "Đầu tư bằng cách chọn số tiền. Ví dụ: Đầu tư $100"
+
+#: src/features/home/components/ReferralCard.tsx:40
+msgid "Investing is better together."
+msgstr "Đầu tư tốt hơn khi cùng nhau."
+
+#: src/app/(auth)/(kyc)/investment-profile.tsx:211
+msgid "INVESTING QUESTIONS"
+msgstr "CÂU HỎI ĐẦU TƯ"
+
+#: src/features/kyc/constants/steps.ts:34
+msgid "Investments"
+msgstr "Đầu tư"
+
+#: src/features/home/components/ReferralCard.tsx:44
+msgid "Invite friends & get $10 for each successful referral."
+msgstr "Mời bạn bè & nhận $10 cho mỗi lời giới thiệu thành công."
+
+#: src/features/home/components/InviteFriends.tsx:43
+msgid "Invite friends. Grow together."
+msgstr "Mời bạn bè. Tăng trưởng cùng nhau."
+
+#: src/features/kyc/schemas/investmentQuestionnaireSchemas.ts:86
+msgid "Job title is required"
+msgstr "Chức danh là bắt buộc"
+
+#: src/features/kyc/schemas/investmentQuestionnaireSchemas.ts:92
+msgid "Job title must be at least 2 characters"
+msgstr "Chức danh phải có ít nhất 2 ký tự"
+
+#: src/features/market/components/KeyStatistics.tsx:66
+msgid "Key Statistics"
+msgstr "Thống kê chính"
+
+#: src/features/kyc/components/customer-profile/Step1Name.tsx:25
+#: src/features/kyc/components/steps/Step1Name.tsx:123
+msgid "Last name"
+msgstr "Họ"
+
+#: src/features/kyc/schemas/customerProfileSchemas.ts:9
+#: src/features/kyc/schemas/customerProfileSchemas.ts:114
+#: src/features/kyc/utils/validation.ts:31
+msgid "Last name is required"
+msgstr "Họ là bắt buộc"
+
+#: src/features/kyc/schemas/customerProfileSchemas.ts:10
+#: src/features/kyc/schemas/customerProfileSchemas.ts:115
+#: src/features/kyc/utils/validation.ts:37
+msgid "Last name must be at least 2 characters"
+msgstr "Họ phải có ít nhất 2 ký tự"
+
+#: src/app/(auth)/(kyc)/review-agreements.tsx:106
+msgid "Last Updated Date: 4 August 2025"
+msgstr "Ngày Cập nhật Cuối cùng: 4 tháng 8 năm 2025"
+
+#: src/features/academy/components/LearnSection.tsx:54
+msgid "LEARN"
+msgstr "HỌC"
+
+#: src/features/kyc/components/customer-profile/Step1Name.tsx:42
+#: src/features/kyc/components/steps/Step1Name.tsx:137
+msgid "Legal first name"
+msgstr "Tên hợp pháp"
+
+#: src/features/kyc/components/customer-profile/Step1Name.tsx:28
+#: src/features/kyc/components/steps/Step1Name.tsx:126
+msgid "Legal last name"
+msgstr "Họ hợp pháp"
+
+#: src/features/kyc/constants/steps.ts:25
+msgid "Less than $20,000"
+msgstr "Ít hơn $20.000"
+
+#: src/features/home/components/EmptyStateScreen.tsx:56
+msgid "Let's start investing"
+msgstr "Hãy bắt đầu đầu tư"
+
+#: src/app/(auth)/phone-number-login.tsx:57
+#: src/app/(auth)/sign-in.tsx:179
+#: src/app/(auth)/sign-up-email.tsx:82
+#: src/app/choose-language.tsx:106
+#: src/components/splash/AnimatedSplashScreen.tsx:197
+msgid "Log in"
+msgstr "Đăng nhập"
+
+#: src/app/(auth)/sign-in.tsx:105
+msgid "Log in to your account"
+msgstr "Đăng nhập vào tài khoản của bạn"
+
+#: src/app/(auth)/sign-in.tsx:70
+msgid "Login Failed"
+msgstr "Đăng nhập thất bại"
+
+#: src/app/(protected)/cash/review.tsx:171
+#: src/features/cash/components/CountdownTimer.tsx:92
+msgid "Lorem ipsum dolor"
+msgstr "Lorem ipsum dolor"
+
+#: src/features/kyc/constants/introScreens.ts:48
+msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+msgstr "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+
+#: src/app/(protected)/cash/review.tsx:184
+msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore."
+msgstr "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore."
+
+#: src/app/(protected)/markets/[id]/review.tsx:119
+msgid "Market"
+msgstr "Thị trường"
+
+#: src/features/home/components/MarketHighlightHorizontalList.tsx:50
+msgid "MARKET HIGHLIGHTS"
+msgstr "ĐIỂM NỔI THỊ TRƯỜNG"
+
+#: src/constants/notification-data.ts:14
+msgid "Market movement"
+msgstr "Di chuyển thị trường"
+
+#: src/constants/notification-data.ts:29
+#: src/constants/notification-data.ts:64
+msgid "Market news"
+msgstr "Tin tức thị trường"
+
+#: src/features/kyc/components/customer-profile/Step1Name.tsx:53
+#: src/features/kyc/components/customer-profile/Step1Name.tsx:56
+#: src/features/kyc/components/steps/Step1Name.tsx:148
+msgid "Middle name"
+msgstr "Tên đệm"
+
+#: src/features/kyc/components/steps/Step1Name.tsx:145
+msgid "Middle name (optional)"
+msgstr "Tên đệm (tùy chọn)"
+
+#: src/features/kyc/utils/validation.ts:63
+msgid "Middle name must be at least 2 characters"
+msgstr "Tên đệm phải có ít nhất 2 ký tự"
+
+#: src/features/kyc/schemas/customerProfileSchemas.ts:20
+msgid "Middle name must be at least 2 characters if provided"
+msgstr "Tên đệm phải có ít nhất 2 ký tự nếu được cung cấp"
+
+#: src/features/kyc/components/customer-profile/Step2Birthday.tsx:124
+#: src/features/kyc/components/steps/Step2Birthday.tsx:171
+msgid "MM"
+msgstr "MM"
+
+#: src/features/kyc/components/steps/Step2Birthday.tsx:168
+msgid "Month"
+msgstr "Tháng"
+
+#: src/features/kyc/schemas/customerProfileSchemas.ts:40
+#: src/features/kyc/schemas/customerProfileSchemas.ts:122
+msgid "Month is required"
+msgstr "Tháng là bắt buộc"
+
+#: src/features/kyc/schemas/customerProfileSchemas.ts:41
+msgid "Month must be a number"
+msgstr "Tháng phải là số"
+
+#: src/features/notifications/components/NotificationList.tsx:48
+msgid "New"
+msgstr "Mới"
+
+#: src/app/(protected)/markets/[id]/index.tsx:235
+msgid "News"
+msgstr "Tin tức"
+
+#: src/features/home/components/EmptyStateScreen.tsx:49
+msgid "Nothing here yet."
+msgstr "Chưa có gì ở đây cả."
+
+#: src/features/kyc/components/customer-profile/Step1Name.tsx:67
+msgid "NFC"
+msgstr "NFC"
+
+#: src/features/kyc/components/steps/Step1Name.tsx:57
+msgid "NFC ID card scanning will be implemented in a future update. For now, please enter your details manually."
+msgstr "Quét thẻ căn cước NFC sẽ được triển khai trong bản cập nhật tương lai. Hiện tại, vui lòng nhập thông tin của bạn thủ công."
+
+#: src/features/kyc/components/steps/Step1Name.tsx:55
+msgid "NFC Scanning"
+msgstr "Quét NFC"
+
+#: src/features/kyc/components/customer-profile/Step1Name.tsx:67
+msgid "NFC scanning coming soon!"
+msgstr "Tính năng quét NFC sắp ra mắt!"
+
+#: src/features/market/components/OrderPlacedBottomSheet.tsx:180
+msgid "NICE AND EASY!"
+msgstr "ĐƠN GIẢN VÀ DỄ DÀNG!"
+
+#: src/components/common/CountryPicker/CountryPicker.tsx:253
+msgid "No countries found"
+msgstr "Không tìm thấy quốc gia nào"
+
+#: src/features/market/components/ChatRoom.tsx:50
+msgid "No messages yet. Start the conversation!"
+msgstr "Chưa có tin nhắn nào. Bắt đầu cuộc trò chuyện!"
+
+#: src/features/market/components/NewsList.tsx:31
+msgid "No news available"
+msgstr "Không có tin nào"
+
+#: src/features/kyc/components/shared/StepNavigation.tsx:48
+msgid "No, Continue"
+msgstr "Không, Tiếp tục"
+
+#: src/app/(protected)/notifications/index.tsx:54
+msgid "Notifications"
+msgstr "Thông báo"
+
+#: src/features/kyc/components/steps/Step1Name.tsx:59
+msgid "OK"
+msgstr "OK"
+
+#: src/features/market/components/KeyStatistics.tsx:76
+msgid "Open"
+msgstr "Mở"
+
+#: src/features/market/components/OrderPlacedBottomSheet.tsx:151
+msgid "Order placed"
+msgstr "Đặt lệnh thành công"
+
+#: src/app/(protected)/markets/[id]/review.tsx:112
+msgid "Order Type"
+msgstr "Loại lệnh"
+
+#: src/app/(protected)/markets/[id]/index.tsx:234
+msgid "Overview"
+msgstr "Tổng quan"
+
+#: src/app/(auth)/sign-in.tsx:141
+#: src/app/(auth)/sign-up-email.tsx:124
+msgid "Password"
+msgstr "Mật khẩu"
+
+#: src/features/auth/schemas/validation.ts:24
+#: src/features/auth/schemas/validation.ts:45
+#: src/features/auth/schemas/validation.ts:68
+msgid "Password is required"
+msgstr "Mật khẩu là bắt buộc"
+
+#: src/features/auth/schemas/validation.ts:26
+#: src/features/auth/schemas/validation.ts:47
+#: src/features/auth/schemas/validation.ts:70
+msgid "Password must be at least 6 characters"
+msgstr "Mật khẩu phải có ít nhất 6 ký tự"
+
+#: src/features/auth/schemas/validation.ts:55
+#: src/features/auth/schemas/validation.ts:78
+msgid "Passwords must match"
+msgstr "Mật khẩu phải khớp"
+
+#: src/features/market/components/FriendsInvestedList.tsx:109
+msgid "People you know invested"
+msgstr "Người bạn biết đã đầu tư"
+
+#: src/components/common/VerificationSuccess/VerificationSuccess.tsx:52
+msgid "Phone Verified!"
+msgstr "Số điện thoại đã được xác minh!"
+
+#: src/features/kyc/components/customer-profile/Step3Email.tsx:26
+msgid "phong@tekoinvest.com"
+msgstr "phong@tekoinvest.com"
+
+#: src/features/auth/schemas/validation.ts:50
+#: src/features/auth/schemas/validation.ts:52
+#: src/features/auth/schemas/validation.ts:73
+#: src/features/auth/schemas/validation.ts:75
+msgid "Please confirm your password"
+msgstr "Vui lòng xác nhận mật khẩu của bạn"
+
+#: src/features/kyc/schemas/investmentQuestionnaireSchemas.ts:18
+#: src/features/kyc/schemas/investmentQuestionnaireSchemas.ts:42
+msgid "Please select a money source"
+msgstr "Vui lòng chọn nguồn tiền"
+
+#: src/features/kyc/schemas/investmentQuestionnaireSchemas.ts:26
+#: src/features/kyc/schemas/investmentQuestionnaireSchemas.ts:43
+msgid "Please select an employment status"
+msgstr "Vui lòng chọn tình trạng việc làm"
+
+#: src/features/kyc/schemas/investmentQuestionnaireSchemas.ts:10
+#: src/features/kyc/schemas/investmentQuestionnaireSchemas.ts:41
+msgid "Please select an investment value range"
+msgstr "Vui lòng chọn phạm vi giá trị đầu tư"
+
+#: src/app/(protected)/cash/add-bank-account.tsx:76
+msgid "Please select bank"
+msgstr "Vui lòng chọn ngân hàng"
+
+#: src/features/kyc/constants/introScreens.ts:47
+msgid "Please start your identification process"
+msgstr "Vui lòng bắt đầu quy trình xác minh của bạn"
+
+#: src/app/(protected)/(tabs)/_layout.tsx:52
+#: src/constants/notification-data.ts:36
+#: src/constants/notification-data.ts:50
+#: src/constants/notification-data.ts:78
+msgid "Portfolio"
+msgstr "Danh mục đầu tư"
+
+#: src/features/kyc/components/steps/Step4Address.tsx:169
+msgid "Postal code"
+msgstr "Mã bưu chính"
+
+#: src/features/kyc/utils/validation.ts:172
+msgid "Postal code is required"
+msgstr "Mã bưu chính là bắt buộc"
+
+#: src/features/market/components/KeyStatistics.tsx:85
+msgid "Previous Close"
+msgstr "Đóng cửa trước đó"
+
+#: src/app/(protected)/markets/[id]/review.tsx:167
+msgid "Price per share"
+msgstr "Giá mỗi cổ phiếu"
+
+#: src/features/market/components/AnalystRatings.tsx:28
+msgid "Price Target $195.5"
+msgstr "Mục tiêu Giá $195,5"
+
+#: src/features/cash/components/PaymentMethodCard.tsx:84
+msgid "Processing"
+msgstr "Đang xử lý"
+
+#: src/components/common/CountdownButton.tsx:29
+msgid "Resend code"
+msgstr "Gửi lại mã"
+
+#: src/features/kyc/components/steps/Step4Address.tsx:133
+msgid "Residential address"
+msgstr "Địa chỉ thường trú"
+
+#: src/features/kyc/constants/steps.ts:44
+msgid "Retired"
+msgstr "Đã nghỉ hưu"
+
+#: src/app/(protected)/cash/review.tsx:43
+#: src/app/(protected)/markets/[id]/order.tsx:214
+msgid "Review"
+msgstr "Xem lại"
+
+#: src/app/(protected)/markets/[id]/review.tsx:65
+msgid "Review {actionTitle}"
+msgstr "Xem lại {actionTitle}"
+
+#: src/features/kyc/constants/introScreens.ts:36
+msgid "Review agreements"
+msgstr "Xem lại các thỏa thuận"
+
+#: src/app/(auth)/(kyc)/review-agreements.tsx:105
+#: src/app/(auth)/(kyc)/review-agreements.tsx:176
+msgid "REVIEW AGREEMENTS"
+msgstr "XEM LẠI CÁC THỎA THUẬN"
+
+#: src/features/kyc/constants/introScreens.ts:37
+msgid "Review your account agreements that cover important information about the services we offer."
+msgstr "Xem lại các thỏa thuận tài khoản bao gồm thông tin quan trọng về dịch vụ chúng tôi cung cấp."
+
+#: src/app/(protected)/favourites.tsx:76
+msgid "Save changes"
+msgstr "Lưu thay đổi"
+
+#: src/features/kyc/constants/steps.ts:33
+msgid "Savings or personal income"
+msgstr "Tiết kiệm hoặc thu nhập cá nhân"
+
+#: src/app/(protected)/cash/add-bank-account.tsx:90
+msgid "Scan QR Code"
+msgstr "Quét mã QR"
+
+#: src/app/(protected)/notifications/search.tsx:40
+#: src/features/notifications/components/SearchBar.tsx:30
+msgid "Search"
+msgstr "Tìm kiếm"
+
+#: src/components/common/CountryPicker/CountryPicker.tsx:229
+msgid "Search country..."
+msgstr "Tìm kiếm quốc gia..."
+
+#: src/features/notifications/components/SearchBar.tsx:81
+msgid "Search notifications"
+msgstr "Tìm kiếm thông báo"
+
+#: src/features/home/components/MarketHighlightHorizontalList.tsx:61
+#: src/features/home/components/PortfolioVerticalList.tsx:79
+msgid "SEE ALL"
+msgstr "XEM TẤT CẢ"
+
+#: src/app/(protected)/cash/add-bank-account.tsx:73
+msgid "Select bank"
+msgstr "Chọn ngân hàng"
+
+#: src/features/cash/components/BankPicker.tsx:196
+msgid "Select Bank"
+msgstr "Chọn Ngân hàng"
+
+#: src/components/common/CountryPicker/CountryPicker.tsx:212
+msgid "Select Country"
+msgstr "Chọn Quốc gia"
+
+#: src/features/kyc/components/investment-profile/Step4EmploymentDetails.tsx:72
+msgid "Select job title"
+msgstr "Chọn chức danh"
+
+#: src/features/kyc/components/shared/OptionSelector.tsx:26
+msgid "Select only one"
+msgstr "Chỉ chọn một"
+
+#: src/features/kyc/components/steps/Step5Citizenship.tsx:207
+msgid "Select your country"
+msgstr "Chọn quốc gia của bạn"
+
+#: src/features/kyc/components/steps/Step5Citizenship.tsx:273
+msgid "Select your country of citizenship. This information is required for regulatory compliance and tax reporting purposes."
+msgstr "Chọn quốc gia công dân của bạn. Thông tin này được yêu cầu cho mục đích tuân thủ quy định và báo cáo thuế."
+
+#: src/features/kyc/components/steps/Step5Citizenship.tsx:244
+msgid "Selected country:"
+msgstr "Quốc gia đã chọn:"
+
+#: src/features/kyc/constants/steps.ts:42
+msgid "Self-employed"
+msgstr "Tự làm chủ"
+
+#: src/app/(protected)/markets/[id]/order.tsx:133
+#: src/app/(protected)/markets/[id]/review.tsx:46
+#: src/features/market/components/AnalystRatings.tsx:84
+#: src/features/market/components/TradingActions.tsx:30
+msgid "Sell"
+msgstr "Bán"
+
+#: src/app/(protected)/portfolio-detail/cash.tsx:50
+msgid "Sell AMD"
+msgstr "Bán AMD"
+
+#: src/app/(protected)/markets/[id]/review.tsx:48
+msgid "Selling"
+msgstr "Đang bán"
+
+#: src/features/market/components/ChatInput.tsx:22
+msgid "Share your thoughts on AMD..."
+msgstr "Chia sẻ suy nghĩ của bạn về AMD..."
+
+#: src/features/market/components/MarketOrderBottomSheet.tsx:70
+msgid "Shares"
+msgstr "Cổ phiếu"
+
+#: src/app/(auth)/sign-up-phone.tsx:66
+msgid "Sign up"
+msgstr "Đăng ký"
+
+#: src/components/splash/AnimatedSplashScreen.tsx:204
+msgid "Sign Up"
+msgstr "Đăng ký"
+
+#: src/app/(auth)/phone-number-login.tsx:134
+msgid "Sign up with e-mail"
+msgstr "Đăng ký bằng email"
+
+#: src/features/market/components/CommunitySentiment.tsx:76
+msgid "Sold"
+msgstr "Đã bán"
+
+#: src/features/market/components/OrderPlacedBottomSheet.tsx:111
+msgid "SOLD"
+msgstr "ĐÃ BÁN"
+
+#: src/features/kyc/components/steps/Step4Address.tsx:181
+#: src/features/kyc/components/steps/Step4Address.tsx:184
+msgid "State / Province"
+msgstr "Tỉnh / Thành"
+
+#: src/features/kyc/utils/validation.ts:167
+msgid "State is required"
+msgstr "Tỉnh / Thành là bắt buộc"
+
+#: src/features/kyc/components/onboarding/OnboardingHeader.tsx:18
+#: src/features/kyc/components/onboarding/OnboardingScreen.tsx:56
+msgid "Steps to get started"
+msgstr "Các bước để bắt đầu"
+
+#: src/app/(protected)/(tabs)/portfolio.tsx:21
+#: src/app/(protected)/portfolio-detail/stocks.tsx:30
+msgid "Stocks"
+msgstr "Cổ phiếu"
+
+#: src/features/kyc/schemas/customerProfileSchemas.ts:90
+#: src/features/kyc/schemas/customerProfileSchemas.ts:128
+#: src/features/kyc/utils/validation.ts:157
+msgid "Street address is required"
+msgstr "Địa chỉ đường là bắt buộc"
+
+#: src/features/kyc/constants/steps.ts:45
+msgid "Student"
+msgstr "Học sinh"
+
+#: src/features/kyc/components/steps/Step5Citizenship.tsx:289
+msgid "Submit"
+msgstr "Gửi"
+
+#: src/features/market/components/OrderPlacedBottomSheet.tsx:163
+msgid "SUCCESSFULLY {actionText} {amount} OF {assetName}."
+msgstr "THÀNH CÔNG {actionText} {amount} CỦA {assetName}."
+
+#: src/app/(auth)/sign-in.tsx:60
+msgid "Successfully logged in to your account."
+msgstr "Đăng nhập vào tài khoản của bạn thành công."
+
+#: src/constants/notification-data.ts:43
+#: src/constants/notification-data.ts:57
+#: src/constants/notification-data.ts:85
+msgid "System / Security"
+msgstr "Hệ thống / Bảo mật"
+
+#: src/features/kyc/schemas/customerProfileSchemas.ts:106
+#: src/features/kyc/schemas/customerProfileSchemas.ts:181
+msgid "Tax ID is required"
+msgstr "Mã số thuế là bắt buộc"
+
+#: src/features/kyc/constants/steps.ts:20
+msgid "Tell us about your employment?"
+msgstr "Hãy cho chúng tôi biết về việc làm của bạn?"
+
+#: src/features/kyc/constants/introScreens.ts:16
+msgid "Tell us about yourself"
+msgstr "Hãy cho chúng tôi biết về bạn"
+
+#: src/app/(auth)/(kyc)/customer-profile.tsx:284
+#: src/features/kyc/components/steps/Step1Name.tsx:92
+#: src/features/kyc/components/steps/Step2Birthday.tsx:112
+#: src/features/kyc/components/steps/Step3Email.tsx:129
+#: src/features/kyc/components/steps/Step4Address.tsx:104
+#: src/features/kyc/components/steps/Step5Citizenship.tsx:174
+msgid "TELL US ABOUT YOURSELF"
+msgstr "HÃY CHO CHÚNG TÔI BIẾT VỀ BẠN"
+
+#: src/features/home/components/EmptyStateScreen.tsx:46
+msgid "THAT'S OKAY. EVERY PORTFOLIO STARTS SOMEWHERE."
+msgstr "KHÔNG SAO. MỌI DANH MỤC ĐỀU BẮT ĐẦU TỪ ĐÂU."
+
+#: src/app/(auth)/phone-number-login.tsx:165
+msgid "Terms of use."
+msgstr "Điều khoản sử dụng."
+
+#: src/features/kyc/components/steps/Step4Address.tsx:194
+msgid "This helps us verify your identity and comply with regulatory requirements. Your address information will be kept secure and used only for account verification purposes."
+msgstr "Điều này giúp chúng tôi xác minh danh tính của bạn và tuân thủ các yêu cầu quy định. Thông tin địa chỉ của bạn sẽ được giữ an toàn và chỉ sử dụng cho mục đích xác minh tài khoản."
+
+#: src/features/market/components/CommunitySentiment.tsx:28
+msgid "This week"
+msgstr "Tuần này"
+
+#: src/app/(protected)/cash/review.tsx:51
+msgid "To"
+msgstr "Đến"
+
+#: src/app/(protected)/cash/transaction.tsx:132
+#: src/app/(protected)/portfolio-detail/cash.tsx:140
+msgid "Top-up"
+msgstr "Nạp tiền"
+
+#: src/app/(protected)/cash/review.tsx:119
+#: src/app/(protected)/markets/[id]/review.tsx:192
+msgid "Total"
+msgstr "Tổng"
+
+#. placeholder {0}: fee.toFixed(2)
+#. placeholder {0}: transactionFee.toFixed(2)
+#: src/app/(protected)/cash/review.tsx:125
+#: src/app/(protected)/markets/[id]/review.tsx:198
+msgid "Transaction fee — ${0}"
+msgstr "Phí giao dịch — ${0}"
+
+#: src/app/(protected)/portfolio-detail/cash.tsx:157
+msgid "TRANSACTIONS"
+msgstr "GIAO DỊCH"
+
+#: src/app/(protected)/cash/bank-account.tsx:66
+msgid "Transfer money to"
+msgstr "Chuyển tiền đến"
+
+#: src/app/(protected)/cash/transfer-sent.tsx:55
+msgid "Transfer Sent!"
+msgstr "Đã chuyển tiền!"
+
+#: src/app/(protected)/cash/review.tsx:79
+msgid "Transfer type"
+msgstr "Loại chuyển tiền"
+
+#: src/features/notifications/components/SearchBar.tsx:83
+msgid "Type to filter notifications by title or content"
+msgstr "Nhập để lọc thông báo theo tiêu đề hoặc nội dung"
+
+#: src/features/kyc/constants/steps.ts:43
+msgid "Unemployed"
+msgstr "Không có việc làm"
+
+#: src/features/kyc/components/customer-profile/Step4Address.tsx:40
+#: src/features/kyc/components/steps/Step4Address.tsx:147
+msgid "Unit / Apartment"
+msgstr "Căn hộ / Chung cư"
+
+#: src/features/kyc/components/steps/Step4Address.tsx:144
+msgid "Unit / apartment (optional)"
+msgstr "Căn hộ / chung cư (tùy chọn)"
+
+#: src/app/(auth)/(kyc)/review-agreements.tsx:89
+#: src/app/(auth)/(kyc)/review-agreements.tsx:152
+msgid "US Tax Form Acknowledgement"
+msgstr "Xác nhận Mẫu Thuế Hoa Kỳ"
+
+#: src/features/kyc/components/steps/Step3Email.tsx:181
+msgid "Use this email"
+msgstr "Sử dụng email này"
+
+#: src/features/kyc/components/customer-profile/Step1Name.tsx:64
+#: src/features/kyc/components/steps/Step1Name.tsx:156
+msgid "Use your ID card with NFC chip"
+msgstr "Sử dụng thẻ căn cước của bạn có chip NFC"
+
+#: src/components/common/VerificationSuccess/VerificationSuccess.tsx:65
+msgid "Verification successful"
+msgstr "Xác minh thành công"
+
+#: src/components/common/VerificationSuccess/VerificationSuccess.tsx:54
+msgid "Verified!"
+msgstr "Đã xác minh!"
+
+#: src/app/(protected)/cash/payment-method.tsx:19
+msgid "Viet QR"
+msgstr "Viet QR"
+
+#: src/app/(protected)/cash/payment-method.tsx:25
+msgid "Viet QR payment method"
+msgstr "Phương thức thanh toán Viet QR"
+
+#: src/app/(auth)/(kyc)/customer-profile.tsx:152
+msgid "Vietnam"
+msgstr "Việt Nam"
+
+#: src/features/notifications/components/NotificationList.tsx:58
+msgid "Viewed"
+msgstr "Đã xem"
+
+#: src/features/market/components/KeyStatistics.tsx:71
+msgid "Volume"
+msgstr "Khối lượng"
+
+#: src/features/market/components/CommunitySentiment.tsx:59
+msgid "Watchlisted"
+msgstr "Đã theo dõi"
+
+#: src/features/kyc/components/customer-profile/Step6USPerson.tsx:18
+#: src/features/kyc/constants/introScreens.ts:17
+msgid "We are required by law to collect certain information about you. The information helps us set up your tax status and verify your identity when you login in to teko."
+msgstr "Chúng tôi được pháp luật yêu cầu thu thập một số thông tin về bạn. Thông tin này giúp chúng tôi thiết lập trạng thái thuế và xác minh danh tính của bạn khi bạn đăng nhập vào teko."
+
+#: src/features/kyc/constants/introScreens.ts:27
+msgid "We need to ask a few questions about you and your investing experience for regulatory purposes."
+msgstr "Chúng tôi cần đặt một số câu hỏi về bạn và kinh nghiệm đầu tư của bạn cho mục đích quy định."
+
+#: src/features/kyc/components/steps/Step3Email.tsx:192
+msgid "We'll use this to send you important updates about your account and investment opportunities."
+msgstr "Chúng tôi sẽ sử dụng thông tin này để gửi cho bạn các cập nhật quan trọng về tài khoản và cơ hội đầu tư."
+
+#: src/app/(auth)/sign-in.tsx:59
+msgid "Welcome back!"
+msgstr "Chào mừng trở lại!"
+
+#: src/app/(auth)/sign-in.tsx:114
+msgid "Welcome back! Please enter your details."
+msgstr "Chào mừng trở lại! Vui lòng nhập thông tin của bạn."
+
+#: src/components/splash/AnimatedSplashScreen.tsx:170
+msgid "WELCOME TO THE"
+msgstr "CHÀO MỪNG ĐẾN VỚI"
+
+#: src/features/kyc/constants/steps.ts:17
+msgid "What is the current total value of your cash and investments?"
+msgstr "Tổng giá trị hiện tại của tiền mặt và đầu tư của bạn là bao nhiêu?"
+
+#: src/features/kyc/components/customer-profile/Step5Citizenship.tsx:23
+msgid "What is your citizenship?"
+msgstr "Quốc tịch của bạn là gì?"
+
+#: src/features/kyc/components/investment-profile/Step4EmploymentDetails.tsx:55
+msgid "What is your Company address"
+msgstr "Địa chỉ công ty của bạn là gì"
+
+#: src/features/kyc/components/investment-profile/Step4EmploymentDetails.tsx:41
+msgid "What is your Company's name?"
+msgstr "Tên công ty của bạn là gì?"
+
+#: src/app/(auth)/sign-up-email.tsx:102
+msgid "What is your e-mail address linked to this account? "
+msgstr "Địa chỉ email nào được liên kết với tài khoản này? "
+
+#: src/features/kyc/components/steps/Step3Email.tsx:133
+#: src/features/kyc/constants/steps.ts:9
+msgid "What is your e-mail?"
+msgstr "Email của bạn là gì?"
+
+#: src/features/kyc/constants/steps.ts:19
+msgid "What is your employment status?"
+msgstr "Tình trạng việc làm của bạn là gì?"
+
+#: src/features/kyc/components/investment-profile/Step4EmploymentDetails.tsx:69
+msgid "What is your job title within the company?"
+msgstr "Chức danh của bạn trong công ty là gì?"
+
+#: src/features/kyc/constants/steps.ts:18
+msgid "What is your main source of money you will use to invest on teko?"
+msgstr "Nguồn tiền chính mà bạn sẽ sử dụng để đầu tư trên teko là gì?"
+
+#: src/features/kyc/components/customer-profile/Step4Address.tsx:23
+#: src/features/kyc/components/steps/Step4Address.tsx:108
+#: src/features/kyc/constants/steps.ts:10
+msgid "What is your residential address?"
+msgstr "Địa chỉ thường trú của bạn là gì?"
+
+#: src/features/kyc/components/customer-profile/Step7TaxId.tsx:23
+#: src/features/kyc/constants/steps.ts:13
+msgid "What is your Tax ID?"
+msgstr "Mã số thuế của bạn là gì?"
+
+#: src/features/kyc/components/customer-profile/Step4Address.tsx:37
+msgid "What is your unit / apartment?"
+msgstr "Căn hộ / chung cư của bạn là gì?"
+
+#: src/features/kyc/components/steps/Step5Citizenship.tsx:178
+#: src/features/kyc/constants/steps.ts:11
+msgid "Where are you a citizen?"
+msgstr "Bạn là công dân của quốc gia nào?"
+
+#: src/app/(auth)/sign-up-phone.tsx:80
+msgid "Which phone number do you want to use?"
+msgstr "Bạn muốn sử dụng số điện thoại nào?"
+
+#: src/app/(auth)/phone-number-login.tsx:71
+msgid "Which phone number is linked to your account?"
+msgstr "Số điện thoại nào được liên kết với tài khoản của bạn?"
+
+#: src/app/(protected)/cash/payment-method.tsx:30
+msgid "Wire Transfer"
+msgstr "Chuyển tiền"
+
+#: src/app/(protected)/cash/payment-method.tsx:36
+msgid "Wire Transfer payment method"
+msgstr "Phương thức thanh toán chuyển tiền"
+
+#: src/app/(protected)/cash/transaction.tsx:137
+#: src/app/(protected)/cash/transaction.tsx:139
+#: src/app/(protected)/portfolio-detail/cash.tsx:67
+#: src/app/(protected)/portfolio-detail/cash.tsx:133
+msgid "Withdraw"
+msgstr "Rút tiền"
+
+#: src/app/(protected)/cash/review.tsx:162
+msgid "Withdraw instantly for a $1 fee if you don't want to wait."
+msgstr "Rút tiền ngay lập tức với phí $1 nếu bạn không muốn chờ đợi."
+
+#: src/app/(protected)/cash/review.tsx:96
+msgid "Withdrawal amount"
+msgstr "Số tiền rút"
+
+#: src/features/market/components/NewsItem.tsx:75
+msgid "Yahoo"
+msgstr "Yahoo"
+
+#: src/features/kyc/components/steps/Step2Birthday.tsx:180
+msgid "Year"
+msgstr "Năm"
+
+#: src/features/kyc/schemas/customerProfileSchemas.ts:51
+#: src/features/kyc/schemas/customerProfileSchemas.ts:123
+msgid "Year is required"
+msgstr "Năm là bắt buộc"
+
+#: src/features/kyc/schemas/customerProfileSchemas.ts:52
+msgid "Year must be a number"
+msgstr "Năm phải là số"
+
+#: src/features/kyc/components/shared/StepNavigation.tsx:41
+msgid "Yes"
+msgstr "Có"
+
+#: src/utils/time.ts:19
+msgid "Yesterday"
+msgstr "Hôm qua"
+
+#: src/features/home/components/InviteFriends.tsx:46
+msgid "You and your friend each get $10 to invest."
+msgstr "Bạn và bạn của bạn mỗi người nhận được $10 để đầu tư."
+
+#: src/features/kyc/utils/validation.ts:117
+msgid "You must be 18 years or older"
+msgstr "Bạn phải từ 18 tuổi trở lên"
+
+#: src/features/kyc/components/steps/Step2Birthday.tsx:199
+msgid "You must be 18 years or older to use TEKO"
+msgstr "Bạn phải từ 18 tuổi trở lên để sử dụng TEKO"
+
+#. placeholder {0}: title.toUpperCase()
+#: src/app/(protected)/portfolio-detail/stocks.tsx:73
+msgid "YOUR {0} PORTFOLIO"
+msgstr "DANH MỤC ĐẦU TƯ {0} CỦA BẠN"
+
+#: src/app/(auth)/confirm-otp.tsx:22
+#: src/components/common/VerificationSuccess/VerificationSuccess.tsx:61
+msgid "Your email has been successfully verified"
+msgstr "Email của bạn đã được xác minh thành công"
+
+#: src/features/home/components/PortfolioVerticalList.tsx:29
+msgid "YOUR GROWING PORTFOLIO"
+msgstr "DANH MỤC ĐẦU TƯ ĐANG TĂNG TRƯỞNG CỦA BẠN"
+
+#: src/app/(protected)/cash/transfer-sent.tsx:58
+msgid "Your money is on its way."
+msgstr "Tiền của bạn đang được chuyển."
+
+#: src/components/common/VerificationSuccess/VerificationSuccess.tsx:63
+msgid "Your phone number has been successfully verified"
+msgstr "Số điện thoại của bạn đã được xác minh thành công"
+
+#: src/features/portfolio/components/PortfolioOverview.tsx:74
+msgid "YOUR PORTFOLIO"
+msgstr "DANH MỤC ĐẦU TƯ CỦA BẠN"
+
+#: src/features/portfolio/components/PortfolioOverview.tsx:95
+msgid "YOUR WALLET"
+msgstr "VÍ CỦA BẠN"
+
+#: src/app/(protected)/(tabs)/index.tsx:102
+msgid "YOUR WEALTH JOURNEY"
+msgstr "HÀNH TRÌNH TÀI SẢN CỦA BẠN"
+
+#: src/features/kyc/components/customer-profile/Step2Birthday.tsx:139
+#: src/features/kyc/components/steps/Step2Birthday.tsx:183
+msgid "YYYY"
+msgstr "YYYY"
+
+#: src/features/kyc/utils/onboarding-helpers.ts:147
+msgid "Verify your identity"
+msgstr "Xác minh danh tính"
+
+#: src/features/kyc/utils/onboarding-helpers.ts:159
+msgid "Take questionnaire"
+msgstr "Trả lời câu hỏi"
+
+#: src/features/kyc/utils/onboarding-helpers.ts:171
+msgid "Deposit funds"
+msgstr "Nạp tiền"
+
+#: src/features/kyc/utils/onboarding-helpers.ts:183
+msgid "Make your first investment"
+msgstr "Thực hiện khoản đầu tư đầu tiên"
+
+#: src/features/kyc/utils/onboarding-helpers.ts:104
+msgid "Completed"
+msgstr "Đã hoàn thành"
+
+#: src/features/kyc/utils/onboarding-helpers.ts:107
+msgid "In progress"
+msgstr "Đang thực hiện"
+
+#: src/features/kyc/utils/onboarding-helpers.ts:109
+msgid "Locked"
+msgstr "Đã khóa"

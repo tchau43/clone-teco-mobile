@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "517427650503",
+    "project_id": "teko-8cd7e",
+    "storage_bucket": "teko-8cd7e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:517427650503:android:68a889552f7997681943e2",
+        "android_client_info": {
+          "package_name": "com.teko.getteko_stage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMaEvyYiF9e2wCehAH64PcPbPl1TLrTe8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

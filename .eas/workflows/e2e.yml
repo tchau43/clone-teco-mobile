@@ -1,0 +1,40 @@
+name: E2E Tests
+
+on:
+  pull_request:
+    branches: ['*']
+
+jobs:
+  build_android_e2e:
+    name: Build Android (E2E)
+    type: build
+    params:
+      platform: android
+      profile: e2e-test
+
+  build_ios_e2e:
+    name: Build iOS (E2E)
+    type: build
+    params:
+      platform: ios
+      profile: e2e-test
+
+  maestro_test_android:
+    name: Run Maestro Tests (Android)
+    needs: [build_android_e2e]
+    type: maestro
+    params:
+      build_id: ${{ needs.build_android_e2e.outputs.build_id }}
+      flow_path:
+        - .maestro/android/auth-flow.yml
+        - .maestro/android/home-flow.yml
+
+  maestro_test_ios:
+    name: Run Maestro Tests (iOS)
+    needs: [build_ios_e2e]
+    type: maestro
+    params:
+      build_id: ${{ needs.build_ios_e2e.outputs.build_id }}
+      flow_path:
+        - .maestro/ios/auth-flow.yml
+        - .maestro/ios/home-flow.yml

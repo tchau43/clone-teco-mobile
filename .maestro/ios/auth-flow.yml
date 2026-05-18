@@ -1,0 +1,4 @@
+appId: com.teko.getteko-stage
+---
+- launchApp
+- assertVisible: "Sign In"

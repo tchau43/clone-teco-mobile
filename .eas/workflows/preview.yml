@@ -1,0 +1,30 @@
+name: Preview Build
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize]
+
+concurrency:
+  cancel_in_progress: true
+  group: ${{ workflow.filename }}-${{ github.ref }}
+
+jobs:
+  build_ios:
+    name: Build iOS Staging
+    type: build
+    params:
+      platform: ios
+      profile: preview
+
+  build_android:
+    name: Build Android Staging
+    type: build
+    params:
+      platform: android
+      profile: preview
+
+  comment:
+    name: Comment on PR
+    type: github-comment
+    after: [build_ios, build_android]

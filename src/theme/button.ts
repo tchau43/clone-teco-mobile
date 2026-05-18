@@ -1,0 +1,91 @@
+import type { ColorType } from '@/theme';
+import { BorderRadius } from '@/theme/borderRadius';
+import { FontSize } from '@/theme/fonts';
+import { Spacing } from '@/theme/spacing';
+
+export default (colors: ColorType) => ({
+  typography: {
+    default: FontSize.MEDIUM,
+    smaller: FontSize.SMALL,
+    subtext: FontSize.EXTRA_SMALL,
+  },
+  roundness: {
+    default: BorderRadius.MEDIUM,
+    rounded: BorderRadius.FULL,
+  },
+  spacing: {
+    paddingVertical: Spacing.PADDING,
+    paddingHorizontal: Spacing.MARGIN,
+  },
+  colors: {
+    primary: {
+      border: colors.border,
+      borderHighlight: colors.border,
+      borderDisabled: '#E9E9E9',
+      background: colors.primaryDark,
+      backgroundHighlight: colors.primary,
+      backgroundDisabled: '#E9E9E9',
+      label: colors.textOnPrimary,
+      labelHighlight: colors.textOnPrimary,
+      labelDisabled: '#929292',
+    },
+    secondary: {
+      border: colors.border,
+      borderHighlight: colors.border,
+      borderDisabled: colors.border,
+      background: colors.accent,
+      backgroundHighlight: colors.palette.yellowTransparent[85],
+      backgroundDisabled: colors.accent,
+      label: colors.primaryDarkest,
+      labelHighlight: colors.primaryDarkest,
+      labelDisabled: colors.textTertiary,
+    },
+    tertiary: {
+      border: colors.border,
+      borderHighlight: colors.border,
+      borderDisabled: colors.border,
+      background: 'transparent',
+      backgroundHighlight: 'transparent',
+      backgroundDisabled: 'transparent',
+      label: colors.text,
+      labelHighlight: colors.text,
+      labelDisabled: colors.text,
+    },
+    text: {
+      border: colors.border,
+      borderHighlight: colors.border,
+      borderDisabled: colors.border,
+      background: colors.surface,
+      backgroundHighlight: colors.backgroundHighlight,
+      backgroundDisabled: colors.surface,
+      label: colors.primary,
+      labelHighlight: colors.primary,
+      labelDisabled: colors.textSecondary,
+    },
+    'text-inline': {
+      border: colors.border,
+      borderHighlight: colors.border,
+      borderDisabled: colors.border,
+      background: colors.surface,
+      backgroundHighlight: colors.surface,
+      backgroundDisabled: colors.surface,
+      label: colors.primaryDark,
+      labelHighlight: colors.primaryDark,
+      labelDisabled: colors.textSecondary,
+    },
+    custom: {
+      border: colors.primary,
+      borderHighlight: colors.primary,
+      borderDisabled: colors.primary,
+      background: colors.primaryDarkest,
+      backgroundHighlight: colors.primary,
+      backgroundDisabled: colors.primaryDarkest,
+      label: colors.textOnPrimary,
+      labelHighlight: colors.textOnPrimary,
+      labelDisabled: colors.textOnPrimary,
+    },
+  },
+  animationConfig: { duration: 200 },
+  minElevationLevel: 0,
+  maxElevationLevel: 4,
+});

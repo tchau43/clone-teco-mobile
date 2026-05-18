@@ -1,0 +1,6 @@
+appId: com.teko.getteko_stage
+---
+- launchApp
+- assertVisible: "Sign In"
+- tapOn: "Sign In"
+- assertVisible: "Email"
